@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.secrets/
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
