@@ -29,7 +29,7 @@ An interactive **Streamlit dashboard** that allows users to upload CSV datasets,
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/your-username/smart-data-analyzer.git
+git clone https://github.com/omkargend455/smart-data-analyzer
 cd smart-data-analyzer
 
 python -m venv venv
